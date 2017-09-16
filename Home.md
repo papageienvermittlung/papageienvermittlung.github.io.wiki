@@ -37,10 +37,13 @@ Hier eine Beispieldatei für einen Gesuch. Nachfolgend wird jeder Eintrag nochma
 * `date`: Das Datum des Gesuches, z.B. `7. August`
 * `images`: Der Name des Bildes in dem Dropbox Ordner, z.B. `bild.jpg`. **Achtung:** Dieser muss in eckingen Klammern stehen, z.B. `["bild.jpsg"]`, aber die Klammern dürfen nicht in Anführungszeichen stehen.
     * (erweitert, zukünftige Funktion): Bei mehreren Bildern alle Bilder mit Komma getrennt in die eckigen Klammern eintragen, z.B. `["bild1.jpg", "bild2.png", "bild3.jpg"]`
-* `description`:
+* `description`: Die Beschreibung des Gesuchs, die angezeigt wird, wenn man auf "Mehr Lesen" oder das Bild klickt. Auch diese muss in einer Zeile stehen. Man kann aber Zeilenumbrüche mit `\n` machen. Also z.B. `hallo\ndu`.
 
 
 ## Hilfe
 
 * `<NAME>` heißt, dass anstelle des Namen etwas anderes stehen soll
     * z.B.: `<NAME>.json` wird bei dem Namen "Papagei" zu `Papagei.json`
+* Warum wird mein Gesuch nicht angezeigt?
+    * Überprüfe ob die Anführungszeichen korrekt gesetzt sind.
+    * Überprüfe ob die Kommata hinter jeder Zeile (außer der letzten) stehen.
