@@ -15,6 +15,21 @@ Die Links führen direkt zum Ziel. So können die Unterpunkte übersprungen werd
 
 ## Gesuche
 
+Hier eine Beispieldatei für einen Gesuch. Nachfolgend wird jeder Eintrag nochmals genauer erklärt.
+
+```js
+{
+  "type": "abgabe",
+  "title": "Beispiel Titel",
+  "author": "John Doe",
+  "contact": "john.doe@example.com",
+  "location": "Köln",
+  "date": "7. August",
+  "images": ["bild.jpg"],
+  "description": "Eine super tolle Beschreibung.\nDiese kann einfache, aber auch doppelte Zeilenumbrüche enthalten.\n\nSo wie diesen hier!"
+}
+```
+
 ## Hilfe
 
 * `<NAME>` heißt, dass anstelle des Namen etwas anderes stehen soll
