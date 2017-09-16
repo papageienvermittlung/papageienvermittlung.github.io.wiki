@@ -6,8 +6,8 @@
 1. Bei [Dropbox](https://www.dropbox.com) anmelden mit den gesendeten Daten
 2. In den Ordner [Apps/papageienvermittlung](https://www.dropbox.com/home/Apps/papageienvermittlung)
     1. Links im Menü auf [Meine Daten](https://www.dropbox.com/home) klicken
-    2. Danach in den Ordner [Apps](https://www.dropbox.com/home/Apps)
-    3. [](https://www.dropbox.com/home/Apps/papageienvermittlung)
+    2. Danach in den Ordner [Apps](https://www.dropbox.com/home/Apps) gehen
+    3. Nun in den Ordner [papageienvermittlung](https://www.dropbox.com/home/Apps/papageienvermittlung) gehen
 3. Die Gesuche als `<NAME>.json` hochladen, wobei der Name keine Rolle spielt
 4. Die Bilder ebenfalls in diesen Ordner hochladen
 
