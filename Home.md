@@ -3,6 +3,8 @@
 
 ## Dropbox
 
+Die Links führen direkt zum Ziel. So können die Unterpunkte übersprungen werden.
+
 1. Bei [Dropbox](https://www.dropbox.com) anmelden mit den gesendeten Daten
 2. In den Ordner [Apps/papageienvermittlung](https://www.dropbox.com/home/Apps/papageienvermittlung)
     1. Links im Menü auf [Meine Daten](https://www.dropbox.com/home) klicken
